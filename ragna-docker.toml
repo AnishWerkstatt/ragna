@@ -1,0 +1,37 @@
+local_root = "/var/ragna"
+auth = "ragna.deploy.NoAuth"
+key_value_store = "ragna.deploy.InMemoryKeyValueStore"
+document = "ragna.core.LocalDocument"
+source_storages = [
+    "ragna.source_storages.Chroma",
+    "ragna.source_storages.LanceDB",
+    "ragna.source_storages.Qdrant",
+]
+assistants = [
+    "ragna.assistants.ClaudeHaiku",
+    "ragna.assistants.ClaudeOpus",
+    "ragna.assistants.ClaudeSonnet",
+    "ragna.assistants.Command",
+    "ragna.assistants.CommandLight",
+    "ragna.assistants.GeminiPro",
+    "ragna.assistants.GeminiUltra",
+    "ragna.assistants.OllamaGemma2B",
+    "ragna.assistants.OllamaPhi2",
+    "ragna.assistants.OllamaLlama2",
+    "ragna.assistants.OllamaLlava",
+    "ragna.assistants.OllamaMistral",
+    "ragna.assistants.OllamaMixtral",
+    "ragna.assistants.OllamaOrcaMini",
+    "ragna.assistants.Gpt35Turbo16k",
+    "ragna.assistants.Gpt4",
+    "ragna.assistants.Jurassic2Ultra",
+    "ragna.assistants.LlamafileAssistant",
+    "ragna.assistants.RagnaDemoAssistant",
+]
+
+hostname = "0.0.0.0"
+port = 31476
+root_path = ""
+origins = ["http://localhost:31476"]
+session_lifetime = 86400
+database_url = "sqlite:////var/ragna/ragna.db"
